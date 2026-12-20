@@ -815,8 +815,7 @@ function Experience() {
         <Reveal delay={80}><h2 style={{ fontFamily: "Georgia, serif", fontSize: "clamp(2rem,4vw,3rem)", fontWeight: 500, color: "#1B2A41", marginBottom: "2.5rem", lineHeight: 1.15 }}>Experience & Education</h2></Reveal>
         <Reveal delay={120}>
           <div style={{ display: "grid", gridTemplateColumns: "175px 1fr", gap: "2.8rem", paddingBottom: "2.2rem", marginBottom: "2.2rem", borderBottom: "1px solid rgba(27,42,65,0.1)" }}>
-            <div style={{ fontSize: "0.79rem", color: "#5a6e87", paddingTop: "0.25rem" }}>Nov 2019 to Jun 2023</div>
-            <div>
+            <div style={{ gridColumn: 2 }}>
               <div style={{ fontFamily: "Georgia, serif", fontSize: "1.45rem", fontWeight: 500, color: "#1B2A41", marginBottom: "0.2rem" }}>Jumia Cameroon</div>
               <div style={{ fontSize: "0.82rem", color: "#5a6e87", marginBottom: "0.9rem" }}>Customer Service Representative</div>
               <ul style={{ listStyle: "none", padding: 0, margin: 0, display: "flex", flexDirection: "column", gap: "0.35rem" }}>
